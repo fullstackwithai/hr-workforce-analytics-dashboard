@@ -1,20 +1,12 @@
+![HR Workforce Analytics Dashboard premium hero](assets/readme-hero.svg)
+
 # HR Workforce Analytics Dashboard
 
 > People analytics dashboard for workforce planning, attrition trends, hiring pipeline visibility, department headcount, and employee performance insight.
 
 Built by **Arsim Shefkiu** under **FullStackWithAI**.
 
-<p align="center">
-  <img alt="People Analytics" src="https://img.shields.io/badge/People%20Analytics-Workforce%20Intelligence-4F46E5?style=for-the-badge" />
-  <img alt="HR BI" src="https://img.shields.io/badge/HR%20BI-Attrition%20%26%20Hiring-111827?style=for-the-badge" />
-  <img alt="FullStackWithAI" src="https://img.shields.io/badge/FullStackWithAI-Workforce%20Dashboard-7C3AED?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <a href="https://www.designhubmk.com"><strong>www.designhubmk.com</strong></a> ·
-  <strong>arsim@designhubmk.com</strong> ·
-  <a href="https://github.com/fullstackwithai"><strong>GitHub: fullstackwithai</strong></a>
-</p>
+[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
 
 ---
 
@@ -72,6 +64,8 @@ This repository is presented as a premium HR and workforce analytics dashboard f
 
 ```text
 hr-workforce-analytics-dashboard/
+├── assets/
+│   └── readme-hero.svg
 ├── data/
 │   └── workforce-sample.csv
 ├── sql/
@@ -97,12 +91,6 @@ hr-workforce-analytics-dashboard/
 |---|---|
 | I build workforce dashboards that turn people data into clearer planning and operational insight. | **FullStackWithAI** represents premium portfolio work around practical dashboards, clean reporting, and AI-assisted execution. |
 
-<p align="center">
-  <strong>Theme:</strong> People Analytics · HR BI · Workforce Planning · Attrition Intelligence
-</p>
+**Theme:** People Analytics · HR BI · Workforce Planning · Attrition Intelligence
 
-<p align="center">
-  <a href="https://www.designhubmk.com"><strong>www.designhubmk.com</strong></a> ·
-  <strong>arsim@designhubmk.com</strong> ·
-  <a href="https://github.com/fullstackwithai"><strong>GitHub: fullstackwithai</strong></a>
-</p>
+[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
